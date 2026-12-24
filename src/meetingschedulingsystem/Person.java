@@ -1,7 +1,7 @@
 /*
  * Copyright (C) 2015 Yehya Awad
  *
- * Licensed under the MIT License. See the LICENSE file for details.
+ * Licensed under the PolyForm Noncommercial License 1.0.0. See the LICENSE file for details.
  */
 
 package meetingschedulingsystem;
